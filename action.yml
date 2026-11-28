@@ -1,0 +1,33 @@
+name: 'Zenkaku Guard'
+description: 'Fail CI when full-width (zenkaku) characters such as U+3000 ideographic spaces hide in code positions.'
+author: 'zenkaku-guard contributors'
+branding:
+  icon: 'shield'
+  color: 'red'
+inputs:
+  path:
+    description: 'Path(s) to scan, separated by spaces'
+    required: false
+    default: '.'
+  format:
+    description: 'Output format: text, json or sarif'
+    required: false
+    default: 'text'
+  include-strings:
+    description: 'Also report full-width characters inside string literals'
+    required: false
+    default: 'false'
+  include-comments:
+    description: 'Also report full-width characters inside comments'
+    required: false
+    default: 'false'
+  fail-on-findings:
+    description: 'Fail the step when findings exist'
+    required: false
+    default: 'true'
+outputs:
+  findings-count:
+    description: 'Total number of full-width characters reported'
+runs:
+  using: 'node20'
+  main: 'src/cli.js'
