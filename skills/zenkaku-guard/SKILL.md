@@ -1,6 +1,6 @@
 ---
 name: zenkaku-guard
-description: Find full-width (zenkaku) characters hiding in code and config files — U+3000 ideographic spaces and full-width ASCII lookalikes such as ３, ： or ｉｆ, usually typed while a Japanese IME was active — and optionally auto-fix them. Use when scanning a repository or CI pipeline, or when a shell, YAML, or Python file fails with errors that point everywhere except the invisible culprit. Never treat legitimate Japanese prose as a finding: kanji, kana, and Japanese punctuation are not targets.
+description: "Find full-width (zenkaku) characters hiding in code and config files — U+3000 ideographic spaces and full-width ASCII lookalikes such as ３, ： or ｉｆ, usually typed while a Japanese IME was active — and optionally auto-fix them. Use when scanning a repository or CI pipeline, or when a shell, YAML, or Python file fails with errors that point everywhere except the invisible culprit. Never treat legitimate Japanese prose as a finding: kanji, kana, and Japanese punctuation are not targets."
 ---
 
 # zenkaku-guard
